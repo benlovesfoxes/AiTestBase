@@ -1,0 +1,1 @@
+local c = require(game.ServerScriptService.VehicleClass) local i = c.GetVehicleClass(workspace.Vehicles.VULTURE) i:Flip()

@@ -1,0 +1,21 @@
+script.Parent.MouseButton1Click:Connect(function()
+	script.Parent:Destroy()
+end)
+script.Parent.Trash.MouseButton1Click:Connect(function()
+	script.Parent:Destroy()
+end)
+script.Parent.Header.MouseButton1Click:Connect(function()
+	script.Parent:Destroy()
+end)
+script.Parent.Text.MouseButton1Click:Connect(function()
+	script.Parent:Destroy()
+end)
+script.Parent.MouseEnter:Connect(function()
+	script.Parent.Trash.Visible = true
+	script.Parent.ImageColor3 = Color3.new(0.713725, 0, 0)
+end)
+
+script.Parent.MouseLeave:Connect(function()
+	script.Parent.Trash.Visible = false
+	script.Parent.ImageColor3 = Color3.new(0.172549, 0.172549, 0.172549)
+end)
